@@ -19,10 +19,12 @@ RUN apt-get update && apt-get install -y \
     ros-noetic-joint-state-publisher-gui \
     ros-noetic-gazebo-ros \
     ros-noetic-gazebo-ros-pkgs \
+    ros-noetic-gazebo-plugins \
     ros-noetic-gazebo-ros-control \
     ros-noetic-controller-manager \
     ros-noetic-diff-drive-controller \
     ros-noetic-robot-localization \
+    ros-noetic-rtabmap-ros \
     # pgm_map_creator dependencies
     libprotobuf-dev \
     protobuf-compiler \
@@ -48,6 +50,7 @@ RUN echo "source /opt/ros/noetic/setup.bash" >> /root/.bashrc && \
 # Allow X11 forwarding
 ENV DISPLAY=:0
 ENV QT_X11_NO_MITSHM=1
+ENV DISABLE_ROS1_EOL_WARNINGS=1
 
 WORKDIR ${CATKIN_WS}
 

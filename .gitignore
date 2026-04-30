@@ -8,3 +8,4 @@ devel/
 # Python cache
 __pycache__/
 *.pyc
+src/slam/maps/rtabmap.db

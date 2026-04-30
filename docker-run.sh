@@ -4,8 +4,8 @@
 
 set -e
 
-IMAGE_NAME="whereami-ros-noetic"
-CONTAINER_NAME="whereami"
+IMAGE_NAME="mapmyworld-ros-noetic"
+CONTAINER_NAME="mapmyworld"
 WORKSPACE_DIR="$(cd "$(dirname "$0")" && pwd)"
 
 # ── Build image if it doesn't exist (or pass --build to force rebuild) ──────

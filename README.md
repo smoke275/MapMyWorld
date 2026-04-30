@@ -1,57 +1,76 @@
-# Where Am I? - ROS AMCL Localization 🤖📍
+# MapMyWorld - ROS RTAB-Map SLAM
 
-A ROS-based robotics project utilizing the **Adaptive Monte Carlo Localization (AMCL)** stack to localize a mobile robot within a known map environment. The robot uses laser scan data and odometry to estimate its pose, visualized through a converging particle cloud in RViz.
+A ROS Noetic project using **RTAB-Map** (Real-Time Appearance-Based Mapping) to build a 3D map of an indoor environment. The robot uses an RGB-D camera and a Hokuyo lidar to perform simultaneous localisation and mapping (SLAM) with visual loop closure detection.
 
 ![ROS-Noetic](https://img.shields.io/badge/ROS-Noetic-blue)
-![Gazebo](https://img.shields.io/badge/Simulation-Gazebo-orange)
-![Language](https://img.shields.io/badge/C++-11-green)
+![Gazebo](https://img.shields.io/badge/Simulation-Gazebo%2011-orange)
+![RTAB-Map](https://img.shields.io/badge/SLAM-RTAB--Map%200.21-green)
 
-## 📖 Project Overview
-This project demonstrates the integration of the ROS Navigation stack to solve the localization problem. Key components include:
+## Project Overview
 
-1. **`my_robot`**: Contains the URDF description of the robot (with Lidar and Camera) and the Gazebo simulation world.
-2. **`localization`**: The core package containing:
-   * **AMCL Node**: Configured for differential drive physics.
-   * **Map Server**: Provides the static map of the environment.
-   * **Move Base**: Enables path planning and navigation to 2D Nav Goals.
+The robot navigates a simulated 3-room indoor environment and builds a consistent map using:
 
-## 📂 Directory Structure
+- **Visual loop closure** — SIFT feature matching with a bag-of-words vocabulary
+- **ICP scan matching** — lidar-assisted constraint verification (`Reg/Strategy=2`)
+- **g2o pose graph optimisation** — accurate trajectory correction on loop closure
+
+### ROS Packages
+
+| Package | Description |
+|---|---|
+| `my_robot` | Robot URDF (differential drive, Hokuyo lidar, RGB-D camera), Gazebo world |
+| `slam` | RTAB-Map launch files and map storage |
+| `localization` | AMCL-based localisation (uses pre-built map) |
+
+## Directory Structure
+
 ```text
-/home/workspace/catkin_ws/src/
-│
-├── my_robot/                  # Robot description & Gazebo environment
+src/
+├── my_robot/
+│   ├── launch/          # world.launch, robot_description.launch
+│   ├── urdf/            # my_robot.xacro, my_robot.gazebo
+│   └── worlds/          # perfect.world (3-room indoor environment)
+├── slam/
 │   ├── launch/
-│   │   ├── robot_description.launch
-│   │   └── world.launch       # Launches Gazebo world
-│   ├── urdf/
-│   │   └── my_robot.xacro     # Robot structure
-│   └── worlds/
-│       └── [your_world].world
-│
-└── localization/              # Localization & Navigation logic
-    ├── config/                # Navigation parameter files (YAML)
-    ├── launch/
-    │   └── amcl.launch        # Main localization launch file
-    └── maps/
-        ├── map.pgm            # Map image file
-        └── map.yaml           # Map metadata
-    
+│   │   └── mapping.launch   # RTAB-Map SLAM launch
+│   └── maps/
+│       └── rtabmap.db       # Persisted RTAB-Map database
+└── localization/
+    ├── config/          # Navigation YAML params
+    └── launch/
 ```
 
-## Results
+## Running with Docker
 
-### Gazebo 3D World — Indoor Environment
-![Gazebo World](./Screenshot%20from%202026-04-29%2014-53-16.png)
+```bash
+# Build image
+docker build -t mapmyworld-ros-noetic .
 
-### Gazebo Simulation — Top View
-![Gazebo Top View](./Screenshot%20from%202026-04-29%2000-23-43.png)
+# Launch container (X11 forwarded)
+./docker-run.sh
 
-### RViz — AMCL Particle Cloud (Initial Spread)
-![RViz Initial Particles](./Screenshot%20from%202026-04-29%2000-23-11.png)
+# Inside container — build workspace
+cd /catkin_ws && catkin_make
 
-### RViz — AMCL Converged Localization
-![RViz Converged](./Screenshot%20from%202026-04-29%2014-52-51.png)
+# Launch Gazebo world
+roslaunch my_robot world.launch
 
-### Important Repo for PGM Generation
-https://github.com/JZX-MY/pgm_map_creator
-    
+# In a second terminal — launch RTAB-Map
+roslaunch slam mapping.launch
+```
+
+## Key SLAM Parameters
+
+| Parameter | Value | Purpose |
+|---|---|---|
+| `Kp/DetectorStrategy` | 1 (SIFT) | Accurate, distinctive features |
+| `Kp/MaxFeatures` | 1000 | Large vocabulary for loop closure |
+| `Reg/Strategy` | 2 (Visual+ICP) | Camera + lidar fusion |
+| `Optimizer/Strategy` | 2 (g2o) | High-accuracy pose graph |
+| `Rtabmap/DetectionRate` | 2 Hz | Fast node addition |
+
+## References
+
+- [RTAB-Map ROS wiki](http://wiki.ros.org/rtabmap_ros)
+- [pgm_map_creator](https://github.com/JZX-MY/pgm_map_creator)
+
