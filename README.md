@@ -10,7 +10,7 @@ A ROS Noetic project using **RTAB-Map** (Real-Time Appearance-Based Mapping) to 
 
 The robot navigates a simulated 3-room indoor environment and builds a consistent map using:
 
-- **Visual loop closure** — SIFT feature matching with a bag-of-words vocabulary
+- **Visual loop closure** — ORB feature matching with a bag-of-words vocabulary
 - **ICP scan matching** — lidar-assisted constraint verification (`Reg/Strategy=2`)
 - **g2o pose graph optimisation** — accurate trajectory correction on loop closure
 
@@ -47,6 +47,18 @@ src/
 ## Map Output
 
 ![RTAB-Map occupancy grid](Screenshot%20from%202026-05-01%2018-00-58.png)
+
+## Loop Closure Results
+
+The final mapping session produced the following closure statistics (from `rtabmap-info`):
+
+| Link Type | Count | Description |
+|---|---|---|
+| Neighbor | 818 | Sequential odometry edges |
+| **GlobalClosure** | **17** | Long-range loop closures detected by visual bag-of-words |
+| **LocalSpaceClosure** | **708** | Short-range proximity closures from ICP scan matching |
+
+A total of **725 loop closures** were detected over an 82.5 m trajectory (940 nodes), giving the pose graph optimizer strong constraints to produce a consistent, drift-free map.
 
 ## Running with Docker
 
