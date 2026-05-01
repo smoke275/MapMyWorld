@@ -26,7 +26,7 @@
           <geometry>
             <plane>
               <normal>0 0 1</normal>
-              <size>100 100</size>
+              <size>16 14</size>
             </plane>
           </geometry>
           <surface>
@@ -46,18 +46,899 @@
           </surface>
           <max_contacts>10</max_contacts>
         </collision>
-        <visual name='visual'>
+        <visual name='floor_tile_0'>
           <cast_shadows>0</cast_shadows>
+          <pose>-7.0 -6.5 0 0 -0 0</pose>
           <geometry>
             <plane>
               <normal>0 0 1</normal>
-              <size>100 100</size>
+              <size>2.0 2.0</size>
             </plane>
           </geometry>
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_1'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-5.0 -6.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_2'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-3.0 -6.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_3'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-1.0 -6.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_4'>
+          <cast_shadows>0</cast_shadows>
+          <pose>1.0 -6.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_5'>
+          <cast_shadows>0</cast_shadows>
+          <pose>3.0 -6.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_6'>
+          <cast_shadows>0</cast_shadows>
+          <pose>5.0 -6.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_7'>
+          <cast_shadows>0</cast_shadows>
+          <pose>7.0 -6.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_8'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-7.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_9'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-5.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_10'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-3.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_11'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-1.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_12'>
+          <cast_shadows>0</cast_shadows>
+          <pose>1.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_13'>
+          <cast_shadows>0</cast_shadows>
+          <pose>3.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_14'>
+          <cast_shadows>0</cast_shadows>
+          <pose>5.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_15'>
+          <cast_shadows>0</cast_shadows>
+          <pose>7.0 -4.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_16'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-7.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_17'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-5.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_18'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-3.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_19'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-1.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_20'>
+          <cast_shadows>0</cast_shadows>
+          <pose>1.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_21'>
+          <cast_shadows>0</cast_shadows>
+          <pose>3.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_22'>
+          <cast_shadows>0</cast_shadows>
+          <pose>5.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_23'>
+          <cast_shadows>0</cast_shadows>
+          <pose>7.0 -2.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_24'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-7.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_25'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-5.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_26'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-3.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_27'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-1.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_28'>
+          <cast_shadows>0</cast_shadows>
+          <pose>1.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_29'>
+          <cast_shadows>0</cast_shadows>
+          <pose>3.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_30'>
+          <cast_shadows>0</cast_shadows>
+          <pose>5.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_31'>
+          <cast_shadows>0</cast_shadows>
+          <pose>7.0 -0.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_32'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-7.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_33'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-5.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_34'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-3.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_35'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-1.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_36'>
+          <cast_shadows>0</cast_shadows>
+          <pose>1.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_37'>
+          <cast_shadows>0</cast_shadows>
+          <pose>3.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_38'>
+          <cast_shadows>0</cast_shadows>
+          <pose>5.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_39'>
+          <cast_shadows>0</cast_shadows>
+          <pose>7.0 1.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_40'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-7.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_41'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-5.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_42'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-3.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_43'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-1.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_44'>
+          <cast_shadows>0</cast_shadows>
+          <pose>1.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_45'>
+          <cast_shadows>0</cast_shadows>
+          <pose>3.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_46'>
+          <cast_shadows>0</cast_shadows>
+          <pose>5.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_47'>
+          <cast_shadows>0</cast_shadows>
+          <pose>7.0 3.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_48'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-7.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_49'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-5.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_50'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-3.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_51'>
+          <cast_shadows>0</cast_shadows>
+          <pose>-1.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_52'>
+          <cast_shadows>0</cast_shadows>
+          <pose>1.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_53'>
+          <cast_shadows>0</cast_shadows>
+          <pose>3.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_54'>
+          <cast_shadows>0</cast_shadows>
+          <pose>5.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='floor_tile_55'>
+          <cast_shadows>0</cast_shadows>
+          <pose>7.0 5.5 0 0 -0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>2.0 2.0</size>
+            </plane>
+          </geometry>
+          <material>
+            <script>
+              <uri>file://media/materials/scripts/gazebo.material</uri>
+              <name>Gazebo/WoodFloor</name>
             </script>
           </material>
         </visual>
@@ -120,9 +1001,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -165,9 +1046,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -210,9 +1091,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -255,9 +1136,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Wood</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -300,9 +1181,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Wood</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -345,9 +1226,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Wood</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -390,9 +1271,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -415,9 +1296,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -454,9 +1335,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -493,9 +1374,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -558,9 +1439,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/CeilingTiled</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.85 0.85 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -583,9 +1464,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -622,9 +1503,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -661,9 +1542,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -728,7 +1609,7 @@
               <uri>file://media/materials/scripts/gazebo.material</uri>
               <name>Gazebo/Wood</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -753,7 +1634,7 @@
               <uri>file://media/materials/scripts/gazebo.material</uri>
               <name>Gazebo/Wood</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -790,9 +1671,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -829,9 +1710,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -894,9 +1775,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -939,9 +1820,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -966,7 +1847,7 @@
               <uri>file://media/materials/scripts/gazebo.material</uri>
               <name>Gazebo/Wood</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1003,9 +1884,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1042,9 +1923,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/CeilingTiled</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.85 0.85 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1109,7 +1990,7 @@
               <uri>file://media/materials/scripts/gazebo.material</uri>
               <name>Gazebo/Wood</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1152,9 +2033,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/CeilingTiled</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.85 0.85 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1177,9 +2058,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1216,9 +2097,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1255,9 +2136,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1302,7 +2183,7 @@
               <uri>file://media/materials/scripts/gazebo.material</uri>
               <name>Gazebo/Wood</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1339,9 +2220,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/CeilingTiled</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.85 0.85 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1378,9 +2259,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1443,9 +2324,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1490,7 +2371,7 @@
               <uri>file://media/materials/scripts/gazebo.material</uri>
               <name>Gazebo/Wood</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1533,9 +2414,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Wood</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1558,9 +2439,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1597,9 +2478,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1636,9 +2517,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1675,9 +2556,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/CeilingTiled</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.85 0.85 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1714,9 +2595,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1753,9 +2634,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1792,9 +2673,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1857,9 +2738,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1882,9 +2763,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1921,9 +2802,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -1960,9 +2841,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/CeilingTiled</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.85 0.85 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2005,9 +2886,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2044,9 +2925,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2083,9 +2964,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/CeilingTiled</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.85 0.85 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2128,9 +3009,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2167,9 +3048,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2206,9 +3087,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2271,9 +3152,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2316,9 +3197,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/PaintedWall</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.95 0.90 0.85 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2361,9 +3242,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Wood</name>
+              <name>Gazebo/WoodFloor</name>
             </script>
-            <ambient>1 1 1 1</ambient>
+            <ambient>0.80 0.65 0.45 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2406,9 +3287,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Wood</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2451,9 +3332,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2496,9 +3377,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Bricks</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.78 0.56 0.42 1</ambient>
           </material>
           <meta>
             <layer>0</layer>
@@ -2541,9 +3422,9 @@
           <material>
             <script>
               <uri>file://media/materials/scripts/gazebo.material</uri>
-              <name>Gazebo/Grey</name>
+              <name>Gazebo/Wood</name>
             </script>
-            <ambient>0.921569 0.807843 0.615686 1</ambient>
+            <ambient>0.91 0.76 0.55 1</ambient>
           </material>
           <meta>
             <layer>0</layer>

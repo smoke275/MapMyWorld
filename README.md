@@ -40,6 +40,14 @@ src/
     └── launch/
 ```
 
+> **Note:** `rtabmap.db` is too large to include in this repository.
+> Download it from Google Drive: [rtabmap.db](https://drive.google.com/file/d/1-pLx8QG8IHFKXiHPNdW1Wh3KVvGIsJPN/view?usp=sharing)
+> Place it at `src/slam/maps/rtabmap.db` before launching.
+
+## Map Output
+
+![RTAB-Map occupancy grid](Screenshot%20from%202026-05-01%2018-00-58.png)
+
 ## Running with Docker
 
 ```bash
@@ -63,7 +71,7 @@ roslaunch slam mapping.launch
 
 | Parameter | Value | Purpose |
 |---|---|---|
-| `Kp/DetectorStrategy` | 1 (SIFT) | Accurate, distinctive features |
+| `Kp/DetectorStrategy` | 2 (ORB) | Fast, CPU-efficient features |
 | `Kp/MaxFeatures` | 1000 | Large vocabulary for loop closure |
 | `Reg/Strategy` | 2 (Visual+ICP) | Camera + lidar fusion |
 | `Optimizer/Strategy` | 2 (g2o) | High-accuracy pose graph |
